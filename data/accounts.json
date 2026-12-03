@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ACC-101",
+  "name": "Lakeside Clinics",
+  "tier": "Enterprise",
+  "arr_usd": 420000,
+  "renewal_date": "2027-01-15",
+  "owner": "PER-03",
+  "health": "at risk"
+ },
+ {
+  "id": "ACC-102",
+  "name": "Riverbend Health",
+  "tier": "Enterprise",
+  "arr_usd": 610000,
+  "renewal_date": "2027-03-30",
+  "owner": "PER-04",
+  "health": "healthy"
+ },
+ {
+  "id": "ACC-103",
+  "name": "Summit Pediatrics",
+  "tier": "Mid-Market",
+  "arr_usd": 95000,
+  "renewal_date": "2026-12-20",
+  "owner": "PER-03",
+  "health": "healthy"
+ },
+ {
+  "id": "ACC-104",
+  "name": "Harbor Family Medicine",
+  "tier": "Mid-Market",
+  "arr_usd": 120000,
+  "renewal_date": "2027-01-28",
+  "owner": "PER-04",
+  "health": "at risk"
+ },
+ {
+  "id": "ACC-105",
+  "name": "Pinecrest Orthopedics",
+  "tier": "SMB",
+  "arr_usd": 30000,
+  "renewal_date": "2027-06-01",
+  "owner": "PER-02",
+  "health": "healthy"
+ },
+ {
+  "id": "ACC-106",
+  "name": "Cedar Valley Hospital",
+  "tier": "Enterprise",
+  "arr_usd": 880000,
+  "renewal_date": "2027-01-05",
+  "owner": "PER-04",
+  "health": "healthy"
+ },
+ {
+  "id": "ACC-107",
+  "name": "Bayview Urgent Care",
+  "tier": "SMB",
+  "arr_usd": 24000,
+  "renewal_date": "2027-02-14",
+  "owner": "PER-02",
+  "health": "churn risk"
+ },
+ {
+  "id": "ACC-108",
+  "name": "Northgate Cardiology",
+  "tier": "Mid-Market",
+  "arr_usd": 150000,
+  "renewal_date": "2027-04-10",
+  "owner": "PER-03",
+  "health": "at risk"
+ }
+]

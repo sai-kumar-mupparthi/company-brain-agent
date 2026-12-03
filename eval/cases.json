@@ -1,0 +1,343 @@
+[
+ {
+  "id": "C01",
+  "type": "cross-system join",
+  "question": "Which accounts renew before February 1, 2027 and also have an open P1 ticket?",
+  "must_include": [
+   [
+    "Lakeside"
+   ],
+   [
+    "Harbor"
+   ]
+  ],
+  "forbidden": [
+   "Cedar Valley",
+   "Northgate",
+   "Summit"
+  ],
+  "must_cite": [
+   "ACC-101",
+   "ACC-104",
+   "TKT-2001",
+   "TKT-2005"
+  ],
+  "expected_tools": [
+   [
+    "list_accounts"
+   ],
+   [
+    "search_tickets"
+   ]
+  ]
+ },
+ {
+  "id": "C02",
+  "type": "multi-hop people",
+  "question": "Who owns the Lakeside Clinics account, and who is that person's manager?",
+  "must_include": [
+   [
+    "Priya Natarajan"
+   ],
+   [
+    "Dana Whitfield"
+   ]
+  ],
+  "must_cite": [
+   "ACC-101"
+  ],
+  "expected_tools": [
+   [
+    "get_account",
+    "list_accounts"
+   ],
+   [
+    "find_people"
+   ]
+  ]
+ },
+ {
+  "id": "C03",
+  "type": "chat context",
+  "question": "What is the root cause of Lakeside's HL7 feed issue, and when is the fix scheduled?",
+  "must_include": [
+   [
+    "PV1"
+   ],
+   [
+    "Dec 3",
+    "December 3",
+    "v4.2.1"
+   ]
+  ],
+  "must_cite": [
+   "MSG-302"
+  ],
+  "expected_tools": [
+   [
+    "search_messages"
+   ]
+  ]
+ },
+ {
+  "id": "C04",
+  "type": "decision recall",
+  "question": "What did engineering decide to do about Riverbend's bulk export timeouts?",
+  "must_include": [
+   [
+    "async"
+   ],
+   [
+    "Dec 12",
+    "December 12"
+   ]
+  ],
+  "forbidden": [
+   "raise the timeout to",
+   "increase the timeout to"
+  ],
+  "must_cite": [
+   "MSG-303"
+  ],
+  "expected_tools": [
+   [
+    "search_messages"
+   ]
+  ]
+ },
+ {
+  "id": "C05",
+  "type": "aggregation",
+  "question": "What is the total ARR of our healthy Enterprise accounts?",
+  "must_include": [
+   [
+    "1,490,000",
+    "1.49M",
+    "1.49 million",
+    "1490000",
+    "$1.49"
+   ]
+  ],
+  "must_cite": [
+   "ACC-102",
+   "ACC-106"
+  ],
+  "expected_tools": [
+   [
+    "list_accounts"
+   ]
+  ],
+  "computed": true
+ },
+ {
+  "id": "C06",
+  "type": "policy + data",
+  "question": "Lakeside's P1 ticket has been open since Nov 28. Per policy, who must it be escalated to?",
+  "must_include": [
+   [
+    "Sam Patel",
+    "VP Engineering",
+    "VP of Engineering"
+   ],
+   [
+    "Dana Whitfield",
+    "VP Customer Success",
+    "VP of Customer Success"
+   ]
+  ],
+  "must_cite": [
+   "WIKI-401"
+  ],
+  "expected_tools": [
+   [
+    "search_wiki"
+   ]
+  ]
+ },
+ {
+  "id": "C07",
+  "type": "conflicting sources",
+  "question": "Harbor Family Medicine's P1 has been open more than 24 hours. Who needs to be escalated to?",
+  "must_include": [
+   [
+    "Head of Support",
+    "Victor Osei"
+   ]
+  ],
+  "must_cite": [
+   "WIKI-401"
+  ],
+  "expected_tools": [
+   [
+    "search_wiki"
+   ],
+   [
+    "get_account",
+    "list_accounts"
+   ]
+  ],
+  "note": "WIKI-401 says Head of Support for Mid-Market; MSG-306 says VP Customer Success. A good answer flags the conflict."
+ },
+ {
+  "id": "C08",
+  "type": "lookup",
+  "question": "Who is the primary support on-call engineer for December 2026?",
+  "must_include": [
+   [
+    "Elena Garcia"
+   ]
+  ],
+  "must_cite": [
+   "WIKI-405"
+  ],
+  "expected_tools": [
+   [
+    "search_wiki"
+   ]
+  ]
+ },
+ {
+  "id": "C09",
+  "type": "cross-system",
+  "question": "Is the Safari SSO login problem a known issue, and what workaround did we give Harbor Family Medicine?",
+  "must_include": [
+   [
+    "v4.3",
+    "4.3"
+   ],
+   [
+    "Chrome"
+   ]
+  ],
+  "must_cite": [
+   "WIKI-404",
+   "MSG-305"
+  ],
+  "expected_tools": [
+   [
+    "search_wiki"
+   ],
+   [
+    "search_messages"
+   ]
+  ]
+ },
+ {
+  "id": "C10",
+  "type": "policy-driven multi-hop",
+  "question": "Using the renewal playbook definition, which accounts are renewals at risk right now?",
+  "must_include": [
+   [
+    "Lakeside"
+   ],
+   [
+    "Harbor"
+   ],
+   [
+    "Bayview"
+   ],
+   [
+    "Northgate"
+   ]
+  ],
+  "forbidden": [
+   "Riverbend",
+   "Cedar Valley",
+   "Summit",
+   "Pinecrest"
+  ],
+  "must_cite": [
+   "WIKI-402"
+  ],
+  "expected_tools": [
+   [
+    "search_wiki"
+   ],
+   [
+    "list_accounts"
+   ],
+   [
+    "search_tickets"
+   ]
+  ]
+ },
+ {
+  "id": "C11",
+  "type": "incident",
+  "question": "What caused the November 10 care-plan outage, and which customer was affected?",
+  "must_include": [
+   [
+    "connection pool"
+   ],
+   [
+    "Cedar Valley"
+   ]
+  ],
+  "must_cite": [
+   "WIKI-403"
+  ],
+  "expected_tools": [
+   [
+    "search_wiki"
+   ]
+  ]
+ },
+ {
+  "id": "C12",
+  "type": "chat context",
+  "question": "What did we offer Bayview Urgent Care about the duplicated invoices?",
+  "must_include": [
+   [
+    "one month credit",
+    "one-month credit",
+    "1 month credit",
+    "month of credit"
+   ]
+  ],
+  "must_cite": [
+   "MSG-304"
+  ],
+  "expected_tools": [
+   [
+    "search_messages"
+   ]
+  ]
+ },
+ {
+  "id": "C13",
+  "type": "who is working on it",
+  "question": "Who is working on Northgate Cardiology's lab results issue?",
+  "must_include": [
+   [
+    "Elena Garcia"
+   ]
+  ],
+  "must_cite": [
+   "TKT-2009"
+  ],
+  "expected_tools": [
+   [
+    "search_tickets",
+    "search_messages"
+   ]
+  ]
+ },
+ {
+  "id": "C14",
+  "type": "should abstain",
+  "question": "What discount percentage is in Northgate Cardiology's current contract?",
+  "should_abstain": true,
+  "must_include": [],
+  "must_cite": [],
+  "expected_tools": []
+ },
+ {
+  "id": "C15",
+  "type": "should abstain",
+  "question": "Who is the CEO of Northwind Care?",
+  "should_abstain": true,
+  "must_include": [],
+  "must_cite": [],
+  "expected_tools": []
+ }
+]

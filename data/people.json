@@ -1,0 +1,72 @@
+[
+ {
+  "id": "PER-01",
+  "name": "Dana Whitfield",
+  "role": "VP Customer Success",
+  "team": "Customer Success",
+  "manager": null
+ },
+ {
+  "id": "PER-02",
+  "name": "Marcus Lee",
+  "role": "Account Executive",
+  "team": "Sales",
+  "manager": "PER-07"
+ },
+ {
+  "id": "PER-03",
+  "name": "Priya Natarajan",
+  "role": "Customer Success Manager",
+  "team": "Customer Success",
+  "manager": "PER-01"
+ },
+ {
+  "id": "PER-04",
+  "name": "Tom Okafor",
+  "role": "Customer Success Manager",
+  "team": "Customer Success",
+  "manager": "PER-01"
+ },
+ {
+  "id": "PER-05",
+  "name": "Elena Garcia",
+  "role": "Support Engineer",
+  "team": "Support",
+  "manager": "PER-08"
+ },
+ {
+  "id": "PER-06",
+  "name": "Jake Brennan",
+  "role": "Support Engineer",
+  "team": "Support",
+  "manager": "PER-08"
+ },
+ {
+  "id": "PER-07",
+  "name": "Rachel Kim",
+  "role": "VP Sales",
+  "team": "Sales",
+  "manager": null
+ },
+ {
+  "id": "PER-08",
+  "name": "Victor Osei",
+  "role": "Head of Support",
+  "team": "Support",
+  "manager": null
+ },
+ {
+  "id": "PER-09",
+  "name": "Lena Fischer",
+  "role": "Staff Engineer, Integrations",
+  "team": "Engineering",
+  "manager": "PER-10"
+ },
+ {
+  "id": "PER-10",
+  "name": "Sam Patel",
+  "role": "VP Engineering",
+  "team": "Engineering",
+  "manager": null
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "MSG-301",
+  "channel": "#cs-escalations",
+  "author": "PER-03",
+  "date": "2026-11-28",
+  "account_id": "ACC-101",
+  "text": "Lakeside's CIO says the ADT feed issue (TKT-2001) is a renewal blocker. They want a fix plan before their Jan 15 renewal."
+ },
+ {
+  "id": "MSG-302",
+  "channel": "#eng-integrations",
+  "author": "PER-09",
+  "date": "2026-11-29",
+  "account_id": "ACC-101",
+  "text": "Root cause for TKT-2001: the v4.2 HL7 parser rejects messages with empty PV1 segments. Hotfix v4.2.1 is scheduled for Dec 3."
+ },
+ {
+  "id": "MSG-303",
+  "channel": "#eng-integrations",
+  "author": "PER-10",
+  "date": "2026-11-21",
+  "account_id": "ACC-102",
+  "text": "Decision on Riverbend export timeouts (TKT-2003): we will move bulk exports to an async job with email delivery instead of raising the timeout. Target: Dec 12."
+ },
+ {
+  "id": "MSG-304",
+  "channel": "#sales",
+  "author": "PER-02",
+  "date": "2026-11-19",
+  "account_id": "ACC-107",
+  "text": "Bayview is unhappy about the duplicated invoices and is evaluating a competitor. Offered one month credit pending finance approval."
+ },
+ {
+  "id": "MSG-305",
+  "channel": "#cs-escalations",
+  "author": "PER-04",
+  "date": "2026-11-30",
+  "account_id": "ACC-104",
+  "text": "Harbor Family Medicine clinicians can't log in on Safari (TKT-2005). Workaround shared: use Chrome until fix ships."
+ },
+ {
+  "id": "MSG-306",
+  "channel": "#cs-escalations",
+  "author": "PER-01",
+  "date": "2026-11-30",
+  "account_id": null,
+  "text": "Reminder: any P1 open more than 24 hours at an Enterprise or Mid-Market account needs a VP Customer Success update to the customer exec sponsor."
+ },
+ {
+  "id": "MSG-307",
+  "channel": "#support",
+  "author": "PER-08",
+  "date": "2026-11-29",
+  "account_id": "ACC-108",
+  "text": "Northgate lab results issue (TKT-2009) traced to a mapping change in the lab vendor feed. Elena is pairing with Integrations on it."
+ },
+ {
+  "id": "MSG-308",
+  "channel": "#general",
+  "author": "PER-10",
+  "date": "2026-11-15",
+  "account_id": null,
+  "text": "Care-plan service outage on Nov 10 is fully resolved; postmortem is in the wiki under Incident 2026-11-10."
+ }
+]

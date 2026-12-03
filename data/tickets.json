@@ -1,0 +1,92 @@
+[
+ {
+  "id": "TKT-2001",
+  "account_id": "ACC-101",
+  "priority": "P1",
+  "status": "open",
+  "title": "HL7 feed dropping ADT messages after upgrade",
+  "created": "2026-11-28",
+  "assignee": "PER-05"
+ },
+ {
+  "id": "TKT-2002",
+  "account_id": "ACC-101",
+  "priority": "P3",
+  "status": "closed",
+  "title": "Report export shows wrong timezone",
+  "created": "2026-10-02",
+  "assignee": "PER-06"
+ },
+ {
+  "id": "TKT-2003",
+  "account_id": "ACC-102",
+  "priority": "P2",
+  "status": "open",
+  "title": "Bulk patient data export times out over 50k rows",
+  "created": "2026-11-20",
+  "assignee": "PER-06"
+ },
+ {
+  "id": "TKT-2004",
+  "account_id": "ACC-103",
+  "priority": "P3",
+  "status": "open",
+  "title": "Request: custom logo on patient portal",
+  "created": "2026-11-25",
+  "assignee": "PER-06"
+ },
+ {
+  "id": "TKT-2005",
+  "account_id": "ACC-104",
+  "priority": "P1",
+  "status": "open",
+  "title": "SSO login loop for clinicians on Safari",
+  "created": "2026-11-30",
+  "assignee": "PER-05"
+ },
+ {
+  "id": "TKT-2006",
+  "account_id": "ACC-106",
+  "priority": "P2",
+  "status": "closed",
+  "title": "Scheduling sync delay with EHR",
+  "created": "2026-09-14",
+  "assignee": "PER-05"
+ },
+ {
+  "id": "TKT-2007",
+  "account_id": "ACC-106",
+  "priority": "P1",
+  "status": "closed",
+  "title": "Outage: care-plan service 503 errors",
+  "created": "2026-11-10",
+  "assignee": "PER-06"
+ },
+ {
+  "id": "TKT-2008",
+  "account_id": "ACC-107",
+  "priority": "P2",
+  "status": "open",
+  "title": "Billing invoices duplicated in November",
+  "created": "2026-11-18",
+  "assignee": "PER-06"
+ },
+ {
+  "id": "TKT-2009",
+  "account_id": "ACC-108",
+  "priority": "P1",
+  "status": "open",
+  "title": "Lab results not appearing in care timeline",
+  "created": "2026-11-29",
+  "assignee": "PER-05"
+ },
+ {
+  "id": "TKT-2010",
+  "account_id": "ACC-105",
+  "priority": "P3",
+  "status": "closed",
+  "title": "Password reset email delayed",
+  "created": "2026-08-03",
+  "assignee": "PER-06"
+ }
+]
