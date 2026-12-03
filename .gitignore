@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+results/runs.json
+SEND_TO_NOETIC.md

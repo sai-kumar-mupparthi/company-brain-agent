@@ -54,7 +54,21 @@ abstaining) all fail.
 
 ## Results
 
-_Run `python -m eval.run_eval` and paste `results/RESULTS.md` here._
+Model: `gemini-3.5-flash-lite` (Google AI Studio free tier). 15 cases x 1 trial each.
+
+| metric | agent + MCP | flat RAG |
+|---|---|---|
+| pass@1 (overall) | **100** | 73.3 |
+| correct facts | **100** | 73.3 |
+| facts backed by cited source | 100 | 100 |
+| no invented citations | 100 | 100 |
+| must-cite recall | **100** | 93.3 |
+| right tools used | 100 | 13.3 |
+| median latency (s) | 13.3 | 0.7 |
+
+**What the eval caught.** On the first run the agent got 93% of facts right but only 73% were backed by a cited source: it named the right person without citing the ticket that records the assignment, and it attached a citation to an "I don't know" answer. Tightening the citation rules in the shared system prompt (same prompt for both systems) took the agent to 15/15. The flat-RAG baseline still misses questions that need a hop from one record to another (for example, ticket -> assignee), which a single retrieval pass cannot follow.
+
+**Caveats.** One trial per case on a small synthetic dataset; the baseline is deliberately simple (TF-IDF top-6). Run `python -m eval.run_eval --k 3` for pass^3, which measures run-to-run consistency.
 
 ## Run it
 
@@ -72,6 +86,7 @@ python -m eval.run_eval --k 3                            # agent vs baseline, wr
 ```
 
 OpenRouter: set `OPENROUTER_API_KEY` and `MODEL=openai/gpt-4o-mini` (any OpenRouter model id), with langchain-openai installed.
+Gemini (free key from aistudio.google.com): `pip install langchain-google-genai`, set `GOOGLE_API_KEY` and `MODEL=gemini-3.5-flash-lite`.
 Other models: `MODEL=anthropic:claude-haiku-4-5` (ANTHROPIC_API_KEY) or
 `MODEL=bedrock_converse:<model-id>` (AWS credentials).
 
